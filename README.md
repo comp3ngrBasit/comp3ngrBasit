@@ -125,15 +125,6 @@ Walk-forward forecasting with 8 models benchmarked against the grid operator (TS
 
 ---
 
-### GitHub activity
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=comp3ngrBasit&show_icons=true&hide_border=true&theme=transparent&title_color=3B82F6&icon_color=3B82F6&text_color=94A3B8&count_private=true&include_all_commits=true" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=comp3ngrBasit&layout=compact&hide_border=true&theme=transparent&title_color=3B82F6&text_color=94A3B8&langs_count=6" height="165" alt="Top languages"/>
-</div>
-
----
-
 <div align="center">
 
 **Open to AI/ML engineering roles and freelance projects in AI agents, RAG, forecasting and automation.**
